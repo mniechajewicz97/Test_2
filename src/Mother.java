@@ -5,13 +5,12 @@ public class Mother {
     private int id;
     private String name;
     private int age;
-    private List<Newborn> newborns;
+    private List<Newborn> newborns = new ArrayList<>();
 
     public Mother(int id, String name, int age) {
         this.id = id;
         this.name = name;
         this.age = age;
-        this.newborns = new ArrayList<>();
     }
 
     public int getId() {
